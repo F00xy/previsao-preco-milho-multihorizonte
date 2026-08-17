@@ -1,0 +1,8 @@
+tipo_modelo: "transformer"
+camadas_min: 1
+camadas_max: 4
+dimensao_modelo_opcoes: [32, 64, 128]
+num_heads_opcoes: [2, 4, 8]
+dimensao_feedforward_opcoes: [32, 64, 256, 512, 1024]
+dropout_opcoes: [0.0, 0.1, 0.2, 0.3, 0.4]
+janela_opcoes: [5, 10, 20, 30, 60]

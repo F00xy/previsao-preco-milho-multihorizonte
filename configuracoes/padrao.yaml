@@ -1,0 +1,8 @@
+projeto: "previsao_milho"
+seed: 42
+horizonte: 3 
+
+representacao: "nivel"
+
+usar_gpu: true
+salvar_checkpoints: true

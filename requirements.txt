@@ -1,0 +1,28 @@
+# Core
+torch==2.10.0
+pandas==2.2.3
+numpy==2.2.2
+scikit-learn==1.7.2
+scipy==1.15.3
+
+# Otimização
+optuna==4.3.0
+
+# Séries Temporais / Estatística
+statsmodels==0.14.6
+arch==7.2.0
+pmdarima==2.1.1
+
+# Configuração
+pyyaml==6.0.2
+
+# Leitura e preparação dos dados
+openpyxl==3.1.5
+holidays==0.101
+
+# Visualização
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Utilidades
+tqdm==4.67.1

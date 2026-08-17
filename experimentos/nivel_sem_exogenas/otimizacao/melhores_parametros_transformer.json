@@ -1,0 +1,23 @@
+{
+  "modelo": "transformer",
+  "semente": 42,
+  "melhor_trial": 24,
+  "melhor_valor": 9.803780687945448,
+  "parametros": {
+    "janela_observacao": 20,
+    "lr": 0.0008487299190656226,
+    "batch_size": 16,
+    "otimizador": "AdamW",
+    "numHeads": 8,
+    "dimensaoModelo": 64,
+    "numCamadas": 4,
+    "dimensaoFeedforward_0": 1024,
+    "dropout_0": 0.0,
+    "dimensaoFeedforward_1": 512,
+    "dropout_1": 0.1,
+    "dimensaoFeedforward_2": 1024,
+    "dropout_2": 0.1,
+    "dimensaoFeedforward_3": 1024,
+    "dropout_3": 0.2
+  }
+}

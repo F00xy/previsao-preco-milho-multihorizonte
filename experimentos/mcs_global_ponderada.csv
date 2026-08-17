@@ -1,0 +1,17 @@
+modelo_cenario,p-valor,incluido
+retorno_com_exogenas_LSTM,1.0,True
+retorno_sem_exogenas_LSTM,0.07,False
+retorno_sem_exogenas_TRANSFORMER,0.07,False
+retorno_com_exogenas_TRANSFORMER,0.05,False
+retorno_com_exogenas_ARIMAX,0.05,False
+nivel_sem_exogenas_MediaMovel,0.03,False
+nivel_com_exogenas_ARIMAX,0.015,False
+retorno_sem_exogenas_ARIMAX_Calendario,0.015,False
+nivel_sem_exogenas_ARIMAX_Calendario,0.005,False
+retorno_sem_exogenas_MediaMovel,0.005,False
+nivel_sem_exogenas_Persistencia,0.0,False
+nivel_sem_exogenas_LSTM,0.0,False
+nivel_sem_exogenas_TRANSFORMER,0.0,False
+nivel_com_exogenas_TRANSFORMER,0.0,False
+retorno_sem_exogenas_Persistencia,0.0,False
+nivel_com_exogenas_LSTM,0.0,False

@@ -1,0 +1,4 @@
+coluna,adf_statistic,adf_pvalue,adf_estacionaria,kpss_statistic,kpss_pvalue,kpss_estacionaria
+preco_milho_m,-9.182238821524557,2.2357722533588148e-15,True,0.06030858739958269,0.1,True
+preco_dolar_m,0.09756562458936091,0.9658944944298444,False,1.8071931716468017,0.01,False
+preco_milhoCbot_m,-2.1658452388646148,0.21887429889100568,False,0.34108995080153265,0.1,True

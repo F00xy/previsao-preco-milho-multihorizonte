@@ -1,0 +1,12 @@
+caminho_dados_m1: "dados/processados/M1"
+coluna_alvo: "preco_milho_m"
+colunas_exogenas: ["preco_dolar_m", "preco_milhoCbot_m"]
+
+usar_seno_cosseno_mes: true
+caminho_info_calendario: "dados/processados/M1/InfoDataMilho1M.csv"
+
+caminho_retornos: "dados/processados/M1/MilhoPCT1MBrasil.csv"
+
+fracao_teste: 0.15
+
+janela_observacao: 12

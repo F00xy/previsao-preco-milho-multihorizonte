@@ -1,0 +1,6 @@
+tipo_modelo: "lstm"
+camadas_min: 1
+camadas_max: 4
+dimensao_oculta_opcoes: [16, 32, 64, 128, 512]
+dropout_opcoes: [0.0, 0.1, 0.2, 0.3, 0.4]
+janela_opcoes: [5, 10, 15, 20, 30]

@@ -1,0 +1,2 @@
+coluna,adf_statistic,adf_pvalue,adf_estacionaria,kpss_statistic,kpss_pvalue,kpss_estacionaria
+preco_milho_m,-9.182238821524557,2.2357722533588148e-15,True,0.06030858739958269,0.1,True

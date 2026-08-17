@@ -1,0 +1,18 @@
+{
+  "modelo": "lstm",
+  "semente": 42,
+  "melhor_trial": 47,
+  "melhor_valor": 4.084210799167671,
+  "parametros": {
+    "janela_observacao": 5,
+    "lr": 0.00030643574784898264,
+    "batch_size": 16,
+    "otimizador": "Adam",
+    "numCamadas": 3,
+    "dimensaoOculta_0": 64,
+    "dimensaoOculta_1": 512,
+    "dimensaoOculta_2": 512,
+    "dropout_0": 0.3,
+    "dropout_1": 0.1
+  }
+}
